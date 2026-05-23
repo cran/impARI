@@ -1,0 +1,6 @@
+fe0fbfdff68159ea2f01d0e2a919d7e6 *DESCRIPTION
+0b31b1c1279c5c8b5ce60920b9a90f7e *NAMESPACE
+ad9f66aef43d9a97a94d65bec95bdf07 *R/RcppExports.R
+b90bf03d299011cc1cec984934d7f2b6 *man/impARI-package.Rd
+ffd07f20924d2febad1ef12654b69fcd *src/CPPcoding_30oct.cpp
+b770656aed43ab72e772aca9ac9e54a1 *src/RcppExports.cpp
